@@ -1,9 +1,9 @@
 -- =============================================================================
--- ESQUEMA CANÓNICO EN TERCERA FORMA NORMAL (3FN) - 16 TABLAS (0 REDUNDANCIAS)
+-- ESQUEMA SQL SERVER  EN TERCERA FORMA NORMAL 
 -- Motor: Microsoft SQL Server (T-SQL)
 -- Base de Datos: PatitasFelices_DB
 -- Clínica Veterinaria Patitas Felices
--- =============================================================================
+-- ===========================================================Esté es un script de migración y actualización de los usuarios en la base de datos ==================
 
 IF DB_ID(N'PatitasFelices_DB') IS NULL
 BEGIN
