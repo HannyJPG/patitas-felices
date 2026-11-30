@@ -19,8 +19,8 @@ import secrets
 import time
 from typing import Any, Dict, Optional
 
-from .adapter import IDatabaseAdapter
-from .strategy import RBACContext
+from .database_adapter import IDatabaseAdapter
+from .role_authorization_strategy import RBACContext
 
 
 class ErrorSeguridadProxy(PermissionError):

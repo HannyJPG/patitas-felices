@@ -1,11 +1,11 @@
 ---
-// Layout base de las páginas públicas: carga Bootstrap, main.js (PWA + menú móvil),
-// header-auth.js (sesión en Header + ModalLogin) y el modal global ModalAgendarCita.
+// Layout base de las páginas públicas: carga Bootstrap, pwaAndNavigationInit.js (PWA + menú móvil),
+// headerAuthSessionController.js (sesión en Header + ModalLogin) y el modal global ModalAgendarCita.
 import "../styles/global.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import ModalAgendarCita from "../components/ModalAgendarCita.astro";
-import { enlaceWhatsApp } from "../scripts/whatsapp.js";
+import { enlaceWhatsApp } from "../scripts/whatsappMessageBuilder.js";
 interface Props { title: string; inicio?: boolean; }
 const { title, inicio = false } = Astro.props;
 ---
@@ -142,8 +142,8 @@ const { title, inicio = false } = Astro.props;
 
     <script is:inline src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script>
-      import "../scripts/main.js";
-      import "../scripts/modal-agendar-cita.js";
+      import "../scripts/pwaAndNavigationInit.js";
+      import "../scripts/modalAgendarCitaController.js";
     </script>
   </body>
 </html>

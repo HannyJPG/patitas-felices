@@ -17,7 +17,7 @@ import logging
 from typing import Any, Dict, List, Optional
 import unicodedata
 
-from .adapter import IDatabaseAdapter, IWhatsAppNotificationAdapter, WhatsAppAdapter
+from .database_adapter import IDatabaseAdapter, IWhatsAppNotificationAdapter, WhatsAppAdapter
 
 logger = logging.getLogger("patitas_felices.facade")
 

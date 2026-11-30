@@ -34,8 +34,15 @@ from .patterns import (
     WhatsAppAdapter,
     obtener_adaptador_bd,
 )
-from .routers import admin, auth, bd, citas, doctor, tienda
-from .schemas import (  # noqa: F401 - Reexportado por compatibilidad
+from .routers import (
+    admin_crm_router,
+    authentication_router,
+    citas_cliente_router,
+    database_inspector_router,
+    doctor_agenda_router,
+    tienda_checkout_router,
+)
+from .api_schemas import (  # noqa: F401 - Reexportado por compatibilidad
     ActualizarCitaDoctorRequest,
     ActualizarDocumentoRequest,
     CambiarEstadoUsuarioRequest,
@@ -126,12 +133,12 @@ def crear_app(db_adapter: Optional[IDatabaseAdapter] = None) -> FastAPI:
         )
 
     # --- Registro de routers modulares y frontend compilado (dist/) ---
-    app.include_router(auth.router)
-    app.include_router(tienda.router)
-    app.include_router(citas.router)
-    app.include_router(doctor.router)
-    app.include_router(admin.router)
-    app.include_router(bd.router)
+    app.include_router(authentication_router.router)
+    app.include_router(tienda_checkout_router.router)
+    app.include_router(citas_cliente_router.router)
+    app.include_router(doctor_agenda_router.router)
+    app.include_router(admin_crm_router.router)
+    app.include_router(database_inspector_router.router)
 
     dist_dir = Path(__file__).resolve().parent.parent / "dist"
     if dist_dir.is_dir():

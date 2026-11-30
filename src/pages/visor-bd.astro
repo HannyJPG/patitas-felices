@@ -1,7 +1,7 @@
 ---
-// Visor de auditoría SQL Server (/visor-bd): protegido para rol admin y controlado por visor-bd.js
+// Visor de auditoría SQL Server (/visor-bd): protegido para rol admin y controlado por visorBaseDatosController.js
 // (/api/bd/tablas con selector de límite de filas y filtrado local en caché).
-import Layout from "../layouts/Layout.astro";
+import Layout from "../layouts/MainClinicLayout.astro";
 ---
 <Layout title="Visor en Vivo de las 16 Tablas | Patitas Felices">
   <main class="container section-spacing" id="contenido" tabindex="-1">
@@ -62,6 +62,6 @@ import Layout from "../layouts/Layout.astro";
   </style>
 
   <script>
-    import "../scripts/visor-bd.js";
+    import "../scripts/visorBaseDatosController.js";
   </script>
 </Layout>

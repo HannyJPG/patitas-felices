@@ -5,8 +5,8 @@ from fastapi import APIRouter, Header, HTTPException, Request, Response
 from fastapi.responses import FileResponse
 
 from ..patterns import ErrorConexionSQLServer, ErrorConsultaSQLServer
-from ..schemas import TablasBDResponse
-from .deps import manejar_proxy
+from ..api_schemas import TablasBDResponse
+from .proxy_error_handler import manejar_proxy
 
 router = APIRouter()
 

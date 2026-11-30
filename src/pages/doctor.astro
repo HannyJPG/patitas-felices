@@ -1,7 +1,7 @@
 ---
 // Vista dedicada para médicos veterinarios (/doctor): agenda y registro de diagnósticos
-// controlados por doctor.js (/api/doctor/agenda y PATCH /api/doctor/citas/{id}).
-import Layout from "../layouts/Layout.astro";
+// controlados por doctorAgendaController.js (/api/doctor/agenda y PATCH /api/doctor/citas/{id}).
+import Layout from "../layouts/MainClinicLayout.astro";
 ---
 <Layout title="Agenda y Pacientes (Veterinario) | Patitas Felices">
   <main class="container section-spacing" id="contenido" tabindex="-1">
@@ -83,6 +83,6 @@ import Layout from "../layouts/Layout.astro";
     </div>
   </main>
   <script>
-    import "../scripts/doctor.js";
+    import "../scripts/doctorAgendaController.js";
   </script>
 </Layout>

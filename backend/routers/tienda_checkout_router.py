@@ -9,7 +9,7 @@ from ..patterns import (
     ErrorRegistroDuplicadoSQLServer,
     ErrorSeguridadProxy,
 )
-from ..schemas import CatalogoProductosResponse, CheckoutRequest
+from ..api_schemas import CatalogoProductosResponse, CheckoutRequest
 
 router = APIRouter()
 

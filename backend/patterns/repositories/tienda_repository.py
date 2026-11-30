@@ -4,8 +4,8 @@ from __future__ import annotations
 import secrets
 from typing import Any, Dict, List, Optional
 
-from ..sqlserver_schema import ErrorConsultaSQLServer, SQLServerConnection, sql_lit
-from .shared import separar_nombres_apellidos
+from ..sqlserver_connection_schema import ErrorConsultaSQLServer, SQLServerConnection, sql_lit
+from .security_and_whatsapp_adapter import separar_nombres_apellidos
 
 
 class TiendaRepositoryMixin:

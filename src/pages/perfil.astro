@@ -1,7 +1,7 @@
 ---
 // Panel unificado por rol (/perfil): las pestañas ([data-roles], [data-demo-only]) se filtran y cargan
-// mediante perfil.js, perfil/cliente-panel.js y perfil/admin-doctor-panel.js.
-import Layout from "../layouts/Layout.astro";
+// mediante perfilUsuarioController.js, perfil/clientePerfilPanelController.js y perfil/adminDoctorPerfilPanelController.js.
+import Layout from "../layouts/MainClinicLayout.astro";
 ---
 <Layout title="Mi Perfil y Panel Clínico | Patitas Felices">
   <main class="container section-spacing" id="contenido" tabindex="-1">
@@ -602,6 +602,6 @@ import Layout from "../layouts/Layout.astro";
   </main>
 
   <script>
-    import "../scripts/perfil.js";
+    import "../scripts/perfilUsuarioController.js";
   </script>
 </Layout>

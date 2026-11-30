@@ -177,7 +177,7 @@ def test_checkout_rechaza_jwt_invalido_y_compensa_stock_en_fallo(
 
 def test_checkout_rechaza_tipo_documento_invalido_y_rollback_atomico_detalle_ventas():
     """Checkout debe rechazar tipo_documento desconocido y no dejar Factura huérfana si falla detalle_ventas."""
-    from backend.patterns.sqlserver_schema import ErrorConsultaSQLServer
+    from backend.patterns.sqlserver_connection_schema import ErrorConsultaSQLServer
 
     db = SQLServerDatabaseAdapter("PatitasFelices_Test_DB", reset_tables=True, include_demo_users=True)
     app = crear_app(db_adapter=db)

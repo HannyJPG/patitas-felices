@@ -1,6 +1,6 @@
 
 /**
- * api-client.js
+ * httpApiClient.js
  * Cliente HTTP compartido y gestión de sesión JWT en localStorage para todas las vistas Astro.
  * Resuelve automáticamente la URL del backend FastAPI (puerto 8000 en desarrollo o mismo origen en dist/).
  */

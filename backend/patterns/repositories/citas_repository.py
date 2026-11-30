@@ -5,8 +5,8 @@ from datetime import date
 import secrets
 from typing import Any, Dict, List, Optional
 
-from ..sqlserver_schema import ErrorConsultaSQLServer, SQLServerConnection, sql_lit
-from .shared import WhatsAppAdapter, separar_nombres_apellidos
+from ..sqlserver_connection_schema import ErrorConsultaSQLServer, SQLServerConnection, sql_lit
+from .security_and_whatsapp_adapter import WhatsAppAdapter, separar_nombres_apellidos
 
 
 class CitasRepositoryMixin:

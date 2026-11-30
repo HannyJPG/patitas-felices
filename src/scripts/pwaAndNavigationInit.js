@@ -1,6 +1,6 @@
 /**
- * main.js
- * Script global cargado desde Layout.astro: registro del Service Worker (/sw.js),
+ * pwaAndNavigationInit.js
+ * Script global cargado desde MainClinicLayout.astro: registro del Service Worker (/sw.js),
  * botón de instalación PWA ([data-instalar-app]) y menú colapsable responsive ([data-main-menu]).
  */
 
@@ -8,8 +8,8 @@
     if ("serviceWorker" in navigator) {
         window.addEventListener("load", () => {
             navigator.serviceWorker.register("/sw.js").catch/**
- * main.js
- * Script global cargado desde Layout.astro: registro del Service Worker (/sw.js),
+ * pwaAndNavigationInit.js
+ * Script global cargado desde MainClinicLayout.astro: registro del Service Worker (/sw.js),
  * botón de instalación PWA ([data-instalar-app]) y menú colapsable responsive ([data-main-menu]).
  */
 
@@ -128,8 +128,8 @@
                 detenerTemporizador();
                 if (pausadoPorUsuario || interactuando || movimientoReducido.matches) return;
                 temporizador = window.setInterval/**
- * main.js
- * Script global cargado desde Layout.astro: registro del Service Worker (/sw.js),
+ * pwaAndNavigationInit.js
+ * Script global cargado desde MainClinicLayout.astro: registro del Service Worker (/sw.js),
  * botón de instalación PWA ([data-instalar-app]) y menú colapsable responsive ([data-main-menu]).
  */
 

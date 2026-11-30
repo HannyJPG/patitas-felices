@@ -2,12 +2,12 @@
 from typing import Any, Dict, Optional
 from fastapi import APIRouter, Header, HTTPException, Request
 
-from ..schemas import (
+from ..api_schemas import (
     CambiarEstadoUsuarioRequest,
     CrearPersonalRequest,
     ResolverSolicitudMascotaRequest,
 )
-from .deps import manejar_proxy
+from .proxy_error_handler import manejar_proxy
 
 router = APIRouter()
 

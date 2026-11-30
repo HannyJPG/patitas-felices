@@ -21,7 +21,7 @@ from .repositories import (
     separar_nombres_apellidos,
     verificar_password,
 )
-from .sqlserver_schema import (
+from .sqlserver_connection_schema import (
     ErrorConexionSQLServer,
     ErrorConsultaSQLServer,
     ErrorRegistroDuplicadoSQLServer,

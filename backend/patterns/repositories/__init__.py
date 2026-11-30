@@ -1,8 +1,8 @@
 """Repositorios de dominio desacoplados para Microsoft SQL Server (Patrón Repository + Adapter)."""
 
-from .citas_repo import CitasRepositoryMixin
-from .mascotas_repo import MascotasRepositoryMixin
-from .shared import (
+from .citas_repository import CitasRepositoryMixin
+from .mascotas_repository import MascotasRepositoryMixin
+from .security_and_whatsapp_adapter import (
     _PBKDF2_PREFIX,
     IWhatsAppNotificationAdapter,
     WhatsAppAdapter,
@@ -11,8 +11,8 @@ from .shared import (
     separar_nombres_apellidos,
     verificar_password,
 )
-from .tienda_repo import TiendaRepositoryMixin
-from .usuarios_repo import UsuariosRepositoryMixin
+from .tienda_repository import TiendaRepositoryMixin
+from .usuarios_repository import UsuariosRepositoryMixin
 
 __all__ = [
     "_PBKDF2_PREFIX",

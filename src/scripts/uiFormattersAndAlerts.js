@@ -1,8 +1,8 @@
 
 /**
- * ui-utils.js
+ * uiFormattersAndAlerts.js
  * Utilidades puras de presentación (sanitización HTML, alertas Bootstrap, formato de fechas y modo demo).
- * Consumido por admin-app.js, perfil.js, cliente-panel.js y admin-doctor-panel.js.
+ * Consumido por adminCrmConsoleController.js, perfilUsuarioController.js, clientePerfilPanelController.js y adminDoctorPerfilPanelController.js.
  */
 
 export function escapeHtml(valor) {

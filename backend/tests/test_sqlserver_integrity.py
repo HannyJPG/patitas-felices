@@ -132,7 +132,7 @@ def test_auditoria_7_pruebas_obligatorias_persistencia_sqlserver() -> None:
     1. Registro, 2. Consulta SELECT directa, 3. Autenticación, 4. Persistencia tras reinicio,
     5. Control de duplicados, 6. Contraseña incorrecta, 7. Manejo de caída de conexión SQL Server.
     """
-    from backend.patterns.sqlserver_schema import SQLServerConnection
+    from backend.patterns.sqlserver_connection_schema import SQLServerConnection
 
     db_sesion1 = SQLServerDatabaseAdapter(
         "PatitasFelices_Test_DB", reset_tables=True, include_demo_users=False
@@ -276,7 +276,7 @@ def test_sqlserver_concurrencia_multihilo_y_scalar_largo(
 
 def test_execute_multi_statement_y_scalar_vacio_en_sqlserver():
     """execute() debe propagar errores en sentencias posteriores del lote y scalar() manejar OUTPUT vacío."""
-    from backend.patterns.sqlserver_schema import ErrorConsultaSQLServer
+    from backend.patterns.sqlserver_connection_schema import ErrorConsultaSQLServer
 
     db = SQLServerDatabaseAdapter("PatitasFelices_Test_DB", reset_tables=True, include_demo_users=True)
     with pytest.raises(ErrorConsultaSQLServer):
@@ -290,7 +290,7 @@ def test_versionado_esquema_sqlserver_extended_properties(
     db_memoria: SQLServerDatabaseAdapter,
 ) -> None:
     """Verifica el registro de versión en sys.extended_properties sin crear tablas adicionales fuera de las 16 canónicas."""
-    from backend.patterns.sqlserver_schema import obtener_version_esquema
+    from backend.patterns.sqlserver_connection_schema import obtener_version_esquema
 
     assert obtener_version_esquema(db_memoria.conn) == "2026.11.12.01"
     tablas = db_memoria.conn.query_json(

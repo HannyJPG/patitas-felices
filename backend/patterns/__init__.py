@@ -1,6 +1,6 @@
 """Exportación de los 4 Patrones de Diseño GoF implementados en Python."""
 
-from .adapter import (
+from .database_adapter import (
     ErrorConexionSQLServer,
     ErrorConsultaSQLServer,
     ErrorRegistroDuplicadoSQLServer,
@@ -12,14 +12,14 @@ from .adapter import (
     obtener_adaptador_bd,
     verificar_password,
 )
-from .facade import (
+from .tienda_checkout_facade import (
     ErrorProcesoVenta,
     SubsistemaCRMTransacciones,
     SubsistemaGeneradorPDF,
     SubsistemaInventario,
     TiendaFacade,
 )
-from .proxy import (
+from .auth_session_proxy import (
     AuthSessionProxy,
     ErrorSeguridadProxy,
     ISecureController,
@@ -27,7 +27,7 @@ from .proxy import (
     generar_token_jwt,
     verificar_token_jwt,
 )
-from .strategy import (
+from .role_authorization_strategy import (
     AdminRoleStrategy,
     ClientRoleStrategy,
     DoctorRoleStrategy,

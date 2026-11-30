@@ -5,7 +5,7 @@ from datetime import date
 import json
 from typing import Any, Dict, List, Optional
 
-from ..sqlserver_schema import SQLServerConnection, sql_lit
+from ..sqlserver_connection_schema import SQLServerConnection, sql_lit
 
 _SELECT_PACIENTES_BASE = """
     SELECT {top_clause}

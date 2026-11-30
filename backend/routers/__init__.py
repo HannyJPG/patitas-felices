@@ -1,5 +1,19 @@
 """Registro de routers modulares de la API Patitas Felices."""
 
-from . import admin, auth, bd, citas, doctor, tienda
+from . import (
+    admin_crm_router,
+    authentication_router,
+    citas_cliente_router,
+    database_inspector_router,
+    doctor_agenda_router,
+    tienda_checkout_router,
+)
 
-__all__ = ["admin", "auth", "bd", "citas", "doctor", "tienda"]
+__all__ = [
+    "admin_crm_router",
+    "authentication_router",
+    "citas_cliente_router",
+    "database_inspector_router",
+    "doctor_agenda_router",
+    "tienda_checkout_router",
+]

@@ -1,7 +1,7 @@
 ---
 // Catálogo y checkout (/tienda): renderizado inicial SSR con catálogo base y sincronización en vivo
-// de stock, carrito y emisión de boleta PDF desde tienda.js (/api/productos, /api/tienda/checkout).
-import Layout from "../layouts/Layout.astro";
+// de stock, carrito y emisión de boleta PDF desde tiendaCheckoutController.js (/api/productos, /api/tienda/checkout).
+import Layout from "../layouts/MainClinicLayout.astro";
 
 const catalogoInicial = [
   { 
@@ -243,6 +243,6 @@ const catalogoInicial = [
     </div>
   </main>
   <script>
-    import "../scripts/tienda.js";
+    import "../scripts/tiendaCheckoutController.js";
   </script>
 </Layout>
