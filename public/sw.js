@@ -1,6 +1,7 @@
 /**
  * sw.js
  * Service Worker PWA: precarga rutas estáticas en caché (network-first con respaldo offline)
+Esto sirve para que la web funcione como instalable y gestiona el cache de los usuarios 
  * y excluye explícitamente las peticiones /api/ para no servir datos clínicos o de sesión obsoletos.
  */
 

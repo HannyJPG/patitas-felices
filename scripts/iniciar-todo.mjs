@@ -1,5 +1,5 @@
 /**
- * iniciar-todo.mjs
+ * iniciar-todo.mjs arranca los dos 
  * Orquestador de arranque local: levanta FastAPI (uvicorn :8000) y, si existe Astro en node_modules,
  * lanza en paralelo el servidor de desarrollo (:4321). Sin Astro local, FastAPI sirve dist/ unificado.
  */
