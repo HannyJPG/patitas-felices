@@ -1,8 +1,8 @@
 /**
- * perfilUsuarioController.js
+ * controladorPerfilUsuario.js
  * Orquestador principal de perfil.astro: verifica la sesión activa (/api/auth/sesion),
  * renderiza el banner superior y los datos personales, filtra pestañas por rol ([data-roles])
- * y modo demo ([data-demo-only]), y delega la lógica específica a clientePerfilPanelController.js y adminDoctorPerfilPanelController.js.
+ * y modo demo ([data-demo-only]), y delega la lógica específica a controladorPanelCliente.js y controladorPanelDoctorYAdmin.js.
  */
 
 import {
@@ -10,10 +10,10 @@ import {
     guardarSesion,
     obtenerSesion,
     peticionApi,
-} from "./httpApiClient.js";
-import { esModoDemoActivo, mostrarAlerta } from "./uiFormattersAndAlerts.js";
-import { crearControladorCliente } from "./perfil/clientePerfilPanelController.js";
-import { crearControladorDoctorYAdmin } from "./perfil/adminDoctorPerfilPanelController.js";
+} from "./clienteApiHttp.js";
+import { esModoDemoActivo, mostrarAlerta } from "./formatoFechasYAlertas.js";
+import { crearControladorCliente } from "./perfil/controladorPanelCliente.js";
+import { crearControladorDoctorYAdmin } from "./perfil/controladorPanelDoctorYAdmin.js";
 
 (() => {
     const bannerNombre = document.getElementById("perfil-usuario-nombre");

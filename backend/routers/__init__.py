@@ -1,19 +1,19 @@
 """Registro de routers modulares de la API Patitas Felices."""
 
 from . import (
-    admin_crm_router,
-    authentication_router,
-    citas_cliente_router,
-    database_inspector_router,
-    doctor_agenda_router,
-    tienda_checkout_router,
+    rutas_administracion_crm,
+    rutas_agenda_doctor,
+    rutas_autenticacion,
+    rutas_citas_y_clientes,
+    rutas_tienda_y_compras,
+    rutas_visor_base_datos,
 )
 
 __all__ = [
-    "admin_crm_router",
-    "authentication_router",
-    "citas_cliente_router",
-    "database_inspector_router",
-    "doctor_agenda_router",
-    "tienda_checkout_router",
+    "rutas_administracion_crm",
+    "rutas_agenda_doctor",
+    "rutas_autenticacion",
+    "rutas_citas_y_clientes",
+    "rutas_tienda_y_compras",
+    "rutas_visor_base_datos",
 ]

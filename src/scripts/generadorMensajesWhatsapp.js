@@ -1,11 +1,11 @@
 /**
- * whatsappMessageBuilder.js
+ * generadorMensajesWhatsapp.js
  * Generador de enlaces wa.me y plantillas de mensaje para solicitudes de cita desde el navegador.
- * Lee el teléfono oficial desde data/clinicaConfigData.js y los nombres de servicio desde data/serviciosCatalogoData.js.
+ * Lee el teléfono oficial desde data/datosConfiguracionClinica.js y los nombres de servicio desde data/datosCatalogoServicios.js.
  */
 
-import { clinica } from "../data/clinicaConfigData.js";
-import { SERVICIOS } from "../data/serviciosCatalogoData.js";
+import { clinica } from "../data/datosConfiguracionClinica.js";
+import { SERVICIOS } from "../data/datosCatalogoServicios.js";
 
 export function enlaceWhatsApp(mensaje = "Hola, Patitas Felices. Quisiera consultar por la atención de mi mascota.") {
     return "https://wa.me/" + clinica.whatsapp + "?text=" + encodeURIComponent(mensaje);

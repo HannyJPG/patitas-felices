@@ -36,7 +36,7 @@ from backend.patterns import (
 def limpiar_bd_temporal_sqlserver():
     """Elimina la base de datos temporal de pruebas en SQL Server al finalizar la suite."""
     yield
-    from backend.patterns.sqlserver_connection_schema import SQLServerConnection
+    from backend.patterns.conexion_esquema_sqlserver import SQLServerConnection
 
     conn_master = SQLServerConnection(database="master")
     conn_master.execute(

@@ -2,8 +2,8 @@
 from typing import Any, Dict, Optional
 from fastapi import APIRouter, Header, Request
 
-from ..api_schemas import ActualizarCitaDoctorRequest
-from .proxy_error_handler import manejar_proxy
+from ..esquemas_api import ActualizarCitaDoctorRequest
+from .manejador_errores_proxy import manejar_proxy
 
 router = APIRouter()
 

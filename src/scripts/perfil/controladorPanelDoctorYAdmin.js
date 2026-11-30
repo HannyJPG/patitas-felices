@@ -1,13 +1,13 @@
 /**
- * perfil/adminDoctorPerfilPanelController.js
+ * perfil/controladorPanelDoctorYAdmin.js
  * Controlador de las pestañas operativas de médico veterinario y administrador en perfil.astro:
  * agenda médica y diagnóstico clínico (/api/doctor/agenda, PATCH /api/doctor/citas/{id}),
  * catálogo farmacéutico, resumen CRM (/api/admin/crm), personal (/api/admin/personal),
  * cuentas (/api/admin/usuarios/{id}/estado), solicitudes de mascotas y resumen de las 16 tablas (/api/bd/tablas).
  */
 
-import { abrirPdfBoletaAutenticada, peticionApi } from "../httpApiClient.js";
-import { esModoDemoActivo, escapeHtml } from "../uiFormattersAndAlerts.js";
+import { abrirPdfBoletaAutenticada, peticionApi } from "../clienteApiHttp.js";
+import { esModoDemoActivo, escapeHtml } from "../formatoFechasYAlertas.js";
 
 export function crearControladorDoctorYAdmin({ mostrarAlertaGlobal, badgeContadorSolicitudes }) {
     const contenedorAgendaDoctor = document.getElementById("contenedor-agenda-doctor");

@@ -4,12 +4,12 @@ from __future__ import annotations
 from datetime import date
 from typing import Any, Dict, List, Optional
 
-from ..sqlserver_connection_schema import (
+from ..conexion_esquema_sqlserver import (
     ErrorConsultaSQLServer,
     ErrorRegistroDuplicadoSQLServer,
     SQLServerConnection,
 )
-from .security_and_whatsapp_adapter import (
+from .seguridad_y_adaptador_whatsapp import (
     _PBKDF2_PREFIX,
     es_email_valido,
     hashear_password,

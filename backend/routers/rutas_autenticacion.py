@@ -11,8 +11,8 @@ from ..patterns import (
     generar_token_jwt,
     verificar_password,
 )
-from ..patterns.database_adapter import es_email_valido
-from ..api_schemas import (
+from ..patterns.adaptador_base_datos import es_email_valido
+from ..esquemas_api import (
     AuthResponse,
     CambiarPasswordRequest,
     HealthResponse,
@@ -20,7 +20,7 @@ from ..api_schemas import (
     RegistroRequest,
     SesionResponse,
 )
-from .proxy_error_handler import manejar_proxy
+from .manejador_errores_proxy import manejar_proxy
 
 router = APIRouter()
 

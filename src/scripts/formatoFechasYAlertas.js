@@ -1,8 +1,8 @@
 
 /**
- * uiFormattersAndAlerts.js
+ * formatoFechasYAlertas.js
  * Utilidades puras de presentación (sanitización HTML, alertas Bootstrap, formato de fechas y modo demo).
- * Consumido por adminCrmConsoleController.js, perfilUsuarioController.js, clientePerfilPanelController.js y adminDoctorPerfilPanelController.js.
+ * Consumido por controladorConsolaAdministrativa.js, controladorPerfilUsuario.js, controladorPanelCliente.js y controladorPanelDoctorYAdmin.js.
  */
 
 export function escapeHtml(valor) {

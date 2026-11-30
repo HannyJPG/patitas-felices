@@ -7,14 +7,14 @@ from ..patterns import (
     ErrorConsultaSQLServer,
     ErrorRegistroDuplicadoSQLServer,
 )
-from ..api_schemas import (
+from ..esquemas_api import (
     ActualizarDocumentoRequest,
     CitaRequest,
     CrearMascotaRequest,
     DisponibilidadHorariosResponse,
     SolicitarCambioMascotaRequest,
 )
-from .proxy_error_handler import manejar_proxy
+from .manejador_errores_proxy import manejar_proxy
 
 router = APIRouter()
 

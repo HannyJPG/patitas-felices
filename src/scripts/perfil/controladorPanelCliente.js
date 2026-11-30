@@ -1,5 +1,5 @@
 /**
- * perfil/clientePerfilPanelController.js
+ * perfil/controladorPanelCliente.js
  * Controlador de las pestañas de cliente en perfil.astro: vinculación de DNI/RUC (/api/cliente/documento),
  * cambio de contraseña (/api/auth/cambiar-password), alta y solicitudes de mascotas (/api/cliente/mascotas),
  * historial de citas (/api/cliente/mis-citas) y descargas de boletas (/api/cliente/mis-compras).
@@ -10,8 +10,8 @@ import {
     guardarSesion,
     obtenerSesion,
     peticionApi,
-} from "../httpApiClient.js";
-import { escapeHtml } from "../uiFormattersAndAlerts.js";
+} from "../clienteApiHttp.js";
+import { escapeHtml } from "../formatoFechasYAlertas.js";
 
 export function crearControladorCliente({ mostrarAlertaGlobal, recargarPerfil }) {
     const formVincularDoc = document.getElementById("form-vincular-doc-perfil");

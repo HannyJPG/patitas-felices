@@ -35,14 +35,14 @@ from .patterns import (
     obtener_adaptador_bd,
 )
 from .routers import (
-    admin_crm_router,
-    authentication_router,
-    citas_cliente_router,
-    database_inspector_router,
-    doctor_agenda_router,
-    tienda_checkout_router,
+    rutas_administracion_crm,
+    rutas_agenda_doctor,
+    rutas_autenticacion,
+    rutas_citas_y_clientes,
+    rutas_tienda_y_compras,
+    rutas_visor_base_datos,
 )
-from .api_schemas import (  # noqa: F401 - Reexportado por compatibilidad
+from .esquemas_api import (  # noqa: F401 - Reexportado por compatibilidad
     ActualizarCitaDoctorRequest,
     ActualizarDocumentoRequest,
     CambiarEstadoUsuarioRequest,
@@ -133,12 +133,12 @@ def crear_app(db_adapter: Optional[IDatabaseAdapter] = None) -> FastAPI:
         )
 
     # --- Registro de routers modulares y frontend compilado (dist/) ---
-    app.include_router(authentication_router.router)
-    app.include_router(tienda_checkout_router.router)
-    app.include_router(citas_cliente_router.router)
-    app.include_router(doctor_agenda_router.router)
-    app.include_router(admin_crm_router.router)
-    app.include_router(database_inspector_router.router)
+    app.include_router(rutas_autenticacion.router)
+    app.include_router(rutas_tienda_y_compras.router)
+    app.include_router(rutas_citas_y_clientes.router)
+    app.include_router(rutas_agenda_doctor.router)
+    app.include_router(rutas_administracion_crm.router)
+    app.include_router(rutas_visor_base_datos.router)
 
     dist_dir = Path(__file__).resolve().parent.parent / "dist"
     if dist_dir.is_dir():

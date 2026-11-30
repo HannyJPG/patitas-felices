@@ -1,10 +1,10 @@
 /**
- * visorBaseDatosController.js
+ * controladorVisorBaseDatos.js
  * Controlador de la página visor-bd.astro: consulta /api/bd/tablas (protegido por rol admin),
  * mantiene las 16 tablas en caché local y permite filtrar por tabla o ajustar el límite de filas.
  */
 
-import { obtenerSesion, peticionApi } from "./httpApiClient.js";
+import { obtenerSesion, peticionApi } from "./clienteApiHttp.js";
 
 let cacheTablas = {};
 let tablaSeleccionada = "TODAS";

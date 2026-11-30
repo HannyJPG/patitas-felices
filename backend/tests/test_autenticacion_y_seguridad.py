@@ -374,8 +374,8 @@ def test_endpoints_retornan_503_si_sqlserver_desconectado(
     db_memoria: SQLServerDatabaseAdapter,
 ):
     """Los endpoints públicos y administrativos deben responder 503 cuando SQL Server cae."""
-    from backend.patterns.auth_session_proxy import generar_token_jwt
-    from backend.patterns.sqlserver_connection_schema import SQLServerConnection
+    from backend.patterns.proxy_sesion_seguridad import generar_token_jwt
+    from backend.patterns.conexion_esquema_sqlserver import SQLServerConnection
 
     db = db_memoria
     app = crear_app(db_adapter=db)
